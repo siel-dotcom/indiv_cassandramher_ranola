@@ -2,25 +2,29 @@ package com.joysistvi.s04;
 
 public class Operator_Activity {
     public static void main(String[] args) {
-        int age = 18;
-        boolean hasValidID = false;
+
+        int age = 21;
+        boolean hasValidID = true;
 
         boolean isWeekend = false;
         boolean isHoliday = true;
 
-        int score = 80;
+        int score = 12;
 
-        int num = 40;
-        int num2 = 30;
+        int num = 5;
+        int num2 = 20;
 
-        System.out.println("=========================================");
-        System.out.println("  LOGICAL & TERNARY OPERATORS ACTIVITY");
-        System.out.println("=========================================");
-        System.out.println("Allowed to enter event :" + ((age >= 18) && hasValidID));
+        System.out.println("♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡");
+        System.out.println("♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡");
+        System.out.println("♡LOGICAL & TERNARY OPERATORS ACTIVITY♡");
+        System.out.println("♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡");
+        System.out.println("♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡");
+        System.out.println("Allowed to enter event :" + ((age >= 21) && hasValidID));
         System.out.println("No classes today       :" + (isWeekend || isHoliday));
-        System.out.println("Exam Result            :" + ((score >= 75) ? "Passed" : "Failed"));
+        System.out.println("Exam Result            :" + ((score >= 90) ? "Failed" : "Passed"));
         System.out.println("Larger Number          :" + ((num > num2) ? num : num2));
-        System.out.println("=========================================");
+        System.out.println("♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡");
+        System.out.println("♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡");
     }
 }
 
