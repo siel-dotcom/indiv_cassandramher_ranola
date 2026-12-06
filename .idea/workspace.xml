@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1d4977eb-2b39-4be2-b4ad-5ddc49d58793" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s06/activity/LoadRegistrationSimulator_Activity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/joysistvi/s01/activity/HelloWorld_Activity.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/joysistvi/s01/discussion/SampleCode.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/joysistvi/s02/activity/DataType_Activity.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/joysistvi/s02/discussion/DataType.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/joysistvi/s02/discussion/Variable.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/joysistvi/s03/activity/ExpenseCalculator_Activity.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/joysistvi/s03/discussion/ArithmeticOperator.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/joysistvi/s03/discussion/NewClass.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/joysistvi/s03/discussion/UnaryOperator.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/joysistvi/s04/activity/Operator_Activity.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/joysistvi/s05/activity/AgeCategorizer_Activity.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/joysistvi/s06/activity/LoadRegistrationSimulator/LoadRegistrationSimulator_Activity.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/joysistvi/s07/activity/MultiplicationTableScanner_Activity.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/joysistvi/s07/activity/MultiplicationTablesNested_Activity.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/joysistvi/s08/activity/SingleDimensionalArray_Activity.class" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="3MxSFFK3XumYKuE5vVLJqYuIRlD" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AgeCategorizer_Activity.executor": "Run",
+    "Application.DataType_Activity.executor": "Run",
+    "Application.ExpenseCalculator_Activity.executor": "Run",
+    "Application.HelloWorld_Activity.executor": "Run",
+    "Application.JumpStatement.executor": "Run",
+    "Application.LoadRegistrationSimulator_Activity.executor": "Run",
+    "Application.MultiplicationTableScanner_Activity.executor": "Run",
+    "Application.MultiplicationTablesNested_Activity.executor": "Run",
+    "Application.Operator_Activity.executor": "Run",
+    "Application.SingleDimensionalArray.executor": "Run",
+    "Application.SingleDimensionalArray_Activity.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/cassiel/OneDrive/Documents/B526/indiv_cassandramher_ranola",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "SDKs",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "reference.settingsdialog.project.gradle"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-34e2839f716b-intellij.indexing.shared.core-IU-262.9437.185" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.9437.185" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1d4977eb-2b39-4be2-b4ad-5ddc49d58793" name="Changes" comment="" />
+      <created>1796290622161</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796290622161</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
