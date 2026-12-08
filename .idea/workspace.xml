@@ -5,8 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1d4977eb-2b39-4be2-b4ad-5ddc49d58793" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s09/activity/GradesAverageReport_Activity.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s10/activity/StringMethods_Activity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s10/discussion/LoginProgram.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s10/discussion/MathClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s10/discussion/StringClass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s11/activity/MathMethods_Activity.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -41,11 +43,14 @@
     "Application.HelloWorld_Activity.executor": "Run",
     "Application.JumpStatement.executor": "Run",
     "Application.LoadRegistrationSimulator_Activity.executor": "Run",
+    "Application.LoginProgram.executor": "Run",
+    "Application.MathMethods_Activity.executor": "Run",
     "Application.MultiplicationTableScanner_Activity.executor": "Run",
     "Application.MultiplicationTablesNested_Activity.executor": "Run",
     "Application.Operator_Activity.executor": "Run",
     "Application.SingleDimensionalArray.executor": "Run",
     "Application.SingleDimensionalArray_Activity.executor": "Run",
+    "Application.StringClass.executor": "Run",
     "Application.StringMethods_Activity.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
