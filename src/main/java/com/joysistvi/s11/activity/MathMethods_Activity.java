@@ -46,7 +46,6 @@ public class MathMethods_Activity {
         System.out.println("Total Passengers: " + (int) passengers);
         System.out.println("Vehicle Capacity: " + (int) capacity);
         System.out.println("Required Trips: " + (int) trips);
-
         System.out.println("♡♡♡♡♡♡♡-----------------♡♡♡♡♡♡♡");
 
         // 4. Math.random() - Raffle Number Generator
