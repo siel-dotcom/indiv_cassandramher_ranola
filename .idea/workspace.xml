@@ -5,9 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1d4977eb-2b39-4be2-b4ad-5ddc49d58793" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s12/discussion/LoadRegistrationCLI.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s13/activity/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s13/activity/UserAccount.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s11/activity/MathMethods_Activity.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s11/activity/MathMethods_Activity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s12/discussion/LoadRegistrationCLI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s12/discussion/LoadRegistrationCLI.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,6 +44,7 @@
     "Application.LoadRegistrationCLI.executor": "Run",
     "Application.LoadRegistrationSimulator_Activity.executor": "Run",
     "Application.LoginProgram.executor": "Run",
+    "Application.Main.executor": "Run",
     "Application.MathMethods_Activity.executor": "Run",
     "Application.MultiplicationTableScanner_Activity.executor": "Run",
     "Application.MultiplicationTablesNested_Activity.executor": "Run",

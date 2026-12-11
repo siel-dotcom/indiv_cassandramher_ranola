@@ -454,7 +454,7 @@ public class LoadRegistrationCLI {
             }
         }
     }
-c
+
     // CLEAR TERMINAL
     public static void clearScreen() {
 
