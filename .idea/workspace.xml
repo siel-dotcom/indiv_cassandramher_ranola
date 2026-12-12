@@ -4,12 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1d4977eb-2b39-4be2-b4ad-5ddc49d58793" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s13/activity/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s13/activity/UserAccount.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s12/discussion/LoadRegistrationCLI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s12/discussion/LoadRegistrationCLI.java" afterDir="false" />
-    </list>
+    <list default="true" id="1d4977eb-2b39-4be2-b4ad-5ddc49d58793" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -33,47 +28,47 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.AgeCategorizer_Activity.executor": "Run",
-    "Application.DataType_Activity.executor": "Run",
-    "Application.ExpenseCalculator_Activity.executor": "Run",
-    "Application.GradesAverageReport_Activity.executor": "Run",
-    "Application.HelloWorld_Activity.executor": "Run",
-    "Application.JumpStatement.executor": "Run",
-    "Application.LoadRegistrationCLI.executor": "Run",
-    "Application.LoadRegistrationSimulator_Activity.executor": "Run",
-    "Application.LoginProgram.executor": "Run",
-    "Application.Main.executor": "Run",
-    "Application.MathMethods_Activity.executor": "Run",
-    "Application.MultiplicationTableScanner_Activity.executor": "Run",
-    "Application.MultiplicationTablesNested_Activity.executor": "Run",
-    "Application.Operator_Activity.executor": "Run",
-    "Application.SingleDimensionalArray.executor": "Run",
-    "Application.SingleDimensionalArray_Activity.executor": "Run",
-    "Application.StringClass.executor": "Run",
-    "Application.StringMethods_Activity.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/cassiel/OneDrive/Documents/B526/indiv_cassandramher_ranola",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "SDKs",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "reference.settingsdialog.project.gradle"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.AgeCategorizer_Activity.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DataType_Activity.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ExpenseCalculator_Activity.executor&quot;: &quot;Run&quot;,
+    &quot;Application.GradesAverageReport_Activity.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HelloWorld_Activity.executor&quot;: &quot;Run&quot;,
+    &quot;Application.JumpStatement.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LoadRegistrationCLI.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LoadRegistrationSimulator_Activity.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LoginProgram.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MathMethods_Activity.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MultiplicationTableScanner_Activity.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MultiplicationTablesNested_Activity.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Operator_Activity.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SingleDimensionalArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SingleDimensionalArray_Activity.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StringClass.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StringMethods_Activity.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/cassiel/OneDrive/Documents/B526/indiv_cassandramher_ranola&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.project.gradle&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
