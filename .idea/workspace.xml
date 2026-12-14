@@ -5,11 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1d4977eb-2b39-4be2-b4ad-5ddc49d58793" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s15/activity/Ballpen.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s15/activity/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s15/activity/Marker.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s15/activity/Pen.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s15/activity/Pencil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s16/activity/Ballpen.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s16/activity/Clickable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s16/activity/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s16/activity/Marker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s16/activity/Pen.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s16/activity/Pencil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s16/activity/Refillable.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -21,6 +23,7 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Class" />
+        <option value="Interface" />
       </list>
     </option>
   </component>
