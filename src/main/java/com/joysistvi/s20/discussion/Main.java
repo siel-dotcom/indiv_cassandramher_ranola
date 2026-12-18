@@ -20,7 +20,7 @@ public class Main {
 
         try (Connection conn = connect();
              Statement stmnt = conn.createStatement();
-             ResultSet res = stmnt.executeQuery(query)) {
+             ResultSet res  = stmnt.executeQuery(query)) {
 
             while (res.next()) {
                 System.out.println("Artist ID: " + res.getInt("id"));
