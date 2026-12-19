@@ -5,7 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1d4977eb-2b39-4be2-b4ad-5ddc49d58793" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/joysistvi/s20/discussion/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/joysistvi/s20/discussion/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -59,7 +59,7 @@
     &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/cassiel/OneDrive/Documents/B526/indiv_cassandramher_ranola&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/cassiel/OneDrive/Documents/B526/indiv_cassandramher_ranola/src/main/java/com/joysistvi/s19/activity/database&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
@@ -74,7 +74,11 @@
   }
 }</component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\cassiel\OneDrive\Documents\B526\indiv_cassandramher_ranola\src\main\java\com\joysistvi\s19\activity\database" />
+    </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\cassiel\OneDrive\Documents\B526\indiv_cassandramher_ranola\src\main\java\com\joysistvi\s19\activity\database" />
       <recent name="C:\Users\cassiel\OneDrive\Documents\B526\indiv_cassandramher_ranola\src\main\java\com\joysistvi\s18\activity\database" />
     </key>
   </component>
